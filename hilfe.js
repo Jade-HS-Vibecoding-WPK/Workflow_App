@@ -22,7 +22,6 @@ const Help = (() => {
 
   const TEXT = {
     heute: ["Heute", `Dein Tag auf einen Blick. Oben die Zahlen, darunter der Tagesplan. Wische nach links/rechts für andere Tage.
-      <b>„Was mache ich jetzt?“</b> schlägt dir vor, was in die freie Zeit bis zum nächsten Termin passt.
       <b>„Neu planen“</b> verteilt alle Vorschläge neu.${LEGEND_PLAN}`],
     woche: ["Woche", `Die ganze Woche als Stundenplan oder als Liste zum Abhaken. Leere Stelle antippen = neuer Termin zu dieser Zeit.${LEGEND_PLAN}`],
     kalender: ["Kalender", `Der Monat im Überblick. Punkte = Termine (gestrichelt = Vorschlag), ⚑ = Deadline, ✎ = Tagesnotiz, rote Zahl = Feiertag. Tag antippen = Liste des Tages, nochmal antippen = Tagesplan.`],

@@ -14,7 +14,7 @@ Projekt der Vibecoding KI-Werkstatt (WPK) an der Jade Hochschule, November 2026.
 
 | Ansicht | Was sie zeigt |
 |---|---|
-| **Heute** | 4 Kacheln in einer Reihe (Heute · Fällig (Woche) · Ziele & Aufgaben · Hängt hinterher – inkl. überfälliger Aufgaben), Tagesplan 0–24 Uhr mit roter Jetzt-Linie. Zwischen Tagen wischen oder ‹ › blättern. Knöpfe **„Was mache ich jetzt?“** und **„↻ Neu planen“**, Hinweis **„Morgen eingeplant – passt das?“** (ab 14 Uhr) und **„Zur Erinnerung“** für offene Aufgaben |
+| **Heute** | 4 Kacheln in einer Reihe (Heute · Fällig (Woche) · Ziele & Aufgaben · Hängt hinterher – inkl. überfälliger Aufgaben), Tagesplan 0–24 Uhr mit roter Jetzt-Linie. Zwischen Tagen wischen oder ‹ › blättern. Knopf **„↻ Neu planen“**, Hinweis **„Morgen eingeplant – passt das?“** (ab 14 Uhr) und **„Zur Erinnerung“** für offene Aufgaben |
 | **Woche** | Stundenplan (7 Spalten, Kalenderwoche) oder Liste zum Abarbeiten; leere Stelle antippen = neuer Termin |
 | **Kalender** | Monatsraster mit Punkten für Termine, ⚑ für Deadlines, Feiertagen und Urlaub; Tag antippen = Liste des Tages |
 | **Ziele** | Ziele mit Fortschrittsbalken und Status; im Ziel umschaltbar **Liste · Netzplan · Balkenplan** |
@@ -42,7 +42,6 @@ Beim Speichern warnt die App bei **Überschneidungen**, **Sperrzeiten** und wahr
 - **Gleichmäßig statt vollgestopft:** Hat ein Ziel genug Puffer, bekommt es ein Tagespensum (Arbeit verteilt auf ca. 60 % der Werktage bis zur Deadline) und das Wochenende bleibt frei, solange es nicht nötig ist.
 - **Wiederkehrende Aufgaben** erst in der zweiten Hälfte des Abstands (Wäsche jede Woche, fällig Do → ab So); wird es eng, früher. Aufgaben ohne Deadline nur sparsam (nächste 7 Tage, max. 1 Std./Tag).
 - **Automatisch umplanen:** Kommt ein Termin dazwischen, ziehen Vorschläge um (mit Meldung); werden früher Lücken frei, rücken sie nach. Bestätigte Blöcke bewegt die App nie ohne Rückfrage.
-- **„Was mache ich jetzt?“** zeigt die freie Zeit bis zum nächsten Termin und schlägt das Wichtigste vor („Los, jetzt machen“).
 - **Erinnerung alle 2 Tage:** offene Aufgaben mit Deadline, die noch nicht dran sind („Noch ist Zeit – nur damit nichts untergeht“).
 - Einstellbar: Arbeitszeit, max. Std. pro Tag, Urlaub, „Am Wochenende keine Vorschläge“, Vorschläge automatisch an/aus.
 
@@ -122,7 +121,7 @@ Beim Speichern warnt die App bei **Überschneidungen**, **Sperrzeiten** und wahr
 | `store.js` | Speicher-Baustein (einziger Zugriff auf gespeicherte Daten) |
 | `schedule.js` | Was findet an welchem Tag statt (Wiederholungen, Absagen, Zähler) |
 | `cpm.js` | Freie Zeit, kritischer Pfad, Auslastung, Bau-Rechnung in Arbeitstagen |
-| `planer.js` | Vorschläge in freie Zeit, Umplanen, „Was mache ich jetzt?“ |
+| `planer.js` | Vorschläge in freie Zeit, Umplanen |
 | `feiertage.js` | Feiertage laden und zwischenspeichern |
 | `editor.js` | Formulare für Termine und Aufgaben |
 | `verwalten.js` | Sperrzeiten, Tagesnotizen, Daten sichern |

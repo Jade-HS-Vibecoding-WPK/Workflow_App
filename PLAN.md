@@ -3,6 +3,8 @@
 *Zuletzt aktualisiert: Mi 18.11.2026*
 
 ## Hier weitermachen
+
+- ✅ **„Was mache ich jetzt?“ komplett entfernt** (Wunsch Niklas, Mi 02.12.2026): Knopf auf Heute, Funktion `whatNow` samt Helfern in `planer.js`, Hilfetext, CSS und README-Einträge. „↻ Neu planen“ bleibt (rechts ausgerichtet).
 *Stand: Mi 18.11.2026, 14:57 Uhr. Abschluss-Testrunden ohne offene Fehler, Sicherungspunkt `backup-2026-11-18-1457`. Bereit für den Freeze.*
 
 **App:** https://jade-hs-vibecoding-wpk.github.io/Workflow_App/ – alle Etappen 1–4, Extras, 12 Verbesserungen aus Testrunde 1 und alle 4 Ideen aus Testrunde 2 sind fertig.

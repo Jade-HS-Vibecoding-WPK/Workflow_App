@@ -994,7 +994,7 @@ body.no-scroll { overflow: hidden; }
 /* ============================================================
    Planer: Knöpfe auf Heute, Hinweis am Vortag, Vorschlags-Blatt
    ============================================================ */
-.plan-actions { display: flex; gap: 8px; margin: 0 0 12px; }
+.plan-actions { display: flex; justify-content: flex-end; gap: 8px; margin: 0 0 12px; }
 .pill {
   padding: 9px 14px; border: 0; border-radius: 999px;
   background: var(--surface); color: var(--accent);
@@ -1031,7 +1031,6 @@ body.no-scroll { overflow: hidden; }
 }
 .slot-card--option { border-left-style: dashed; }
 .slot-card small, .slot-card span { color: var(--text-2); font-size: 0.85rem; }
-.whatnow-head { margin: 0 0 12px; font-size: 1rem; }
 .lvl { font-weight: 700; }
 .lvl--kritisch { color: #ff3b30; }
 .lvl--eng { color: #ff9500; }

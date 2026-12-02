@@ -139,7 +139,7 @@ const HeuteView = (() => {
     // Hinweis am Vortag (A5): Vorschläge für morgen – passt das?
     const tomorrowIso = Schedule.isoDate(Schedule.addDays(now, 1));
     const privat = Store.getArea() !== "bau";
-    // "Was mache ich jetzt?" / "Neu planen" nur, wenn es etwas zu planen gibt
+    // "Neu planen" nur, wenn es etwas zu planen gibt
     const hasWork = entries.some((e) => !e.done && (e.type === Model.TYPES.AUFGABE || e.type === Model.TYPES.ZIEL));
     // erst ab 14 Uhr – vormittags zählt der heutige Tag (Testrunde 3: Heute übersichtlicher)
     const tomorrowOpts = isToday && privat && now.getHours() >= 14 && typeof Planner !== "undefined" ? Planner.optionsOn(entries, tomorrowIso) : [];
@@ -197,7 +197,6 @@ const HeuteView = (() => {
       </div>
       ${isToday && privat && hasWork ? `
         <div class="plan-actions">
-          <button class="pill pill--primary" data-whatnow>Was mache ich jetzt?</button>
           <button class="pill" data-replan aria-label="Vorschläge neu berechnen">↻ Neu planen</button>
         </div>` : ""}
       ${tomorrowHtml}
@@ -242,8 +241,6 @@ const HeuteView = (() => {
     if (dof) dof.addEventListener("click", async () => { if (!confirm("Alle Beispieldaten entfernen? Deine eigenen Einträge bleiben.")) return; await Demo.remove(); Toast.show("Beispiel entfernt"); });
 
     // Planer-Knöpfe
-    const wn = container.querySelector("[data-whatnow]");
-    if (wn) wn.addEventListener("click", () => Planner.whatNow());
     const rp = container.querySelector("[data-replan]");
     if (rp) rp.addEventListener("click", async () => {
       const r = await Planner.sync({ full: true, silent: true });
