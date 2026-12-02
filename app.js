@@ -15,6 +15,7 @@ const VIEWS = {
   tagesnotizen: { title: "Tagesnotizen", text: "", feature: "" },
   einstellungen:{ title: "Einstellungen",text: "Hier stellst du z. B. Schriftgröße und Baumanagement-Modus ein.", feature: "später" },
   daten:        { title: "Daten sichern", text: "", feature: "" },
+  kontakt:      { title: "Kontakt",      text: "", feature: "" },
   erledigt:     { title: "Erledigt",     text: "Hier landen abgehakte Aufgaben und Ziele.",                    feature: "später (Should)" },
   // Detailseite eines Ziels: Adresse #ziel/<id>, in der Leiste bleibt "Ziele" markiert
   ziel:         { title: "Ziel",         text: "", feature: "", tab: "ziele" },
@@ -36,6 +37,18 @@ function currentViewName() {
 }
 
 // Ansichten, die schon gebaut sind (der Rest zeigt einen Platzhalter)
+// Seite "Kontakt" (Link in der Fußzeile)
+const KontaktView = {
+  render(container) {
+    container.innerHTML = `
+      <section class="contact-card">
+        <p class="contact-card__label">Entwickelt von</p>
+        <p class="contact-card__name">Max Mustermann</p>
+      </section>`;
+  },
+  leave() {},
+};
+
 const RENDERERS = {
   heute: HeuteView,
   aufgaben: AufgabenView,
@@ -48,6 +61,7 @@ const RENDERERS = {
   tagesnotizen: TagesnotizenView,
   daten: DatenView,
   kalender: KalenderView,
+  kontakt: KontaktView,
 };
 let lastView = null;
 

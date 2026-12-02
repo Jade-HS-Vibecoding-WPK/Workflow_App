@@ -4,6 +4,7 @@
 
 ## Hier weitermachen
 
+- ✅ **Fußzeile „Kontakt“** (Wunsch Niklas, Mi 02.12.2026): ganz unten auf jeder Seite (bei kurzen Seiten am unteren Rand über der Leiste, bei langen nach dem Inhalt; `body` als Flex-Spalte). Tippen öffnet die Seite `#kontakt` mit „Entwickelt von Max Mustermann“ (`KontaktView` in `app.js`).
 - ✅ **„Was mache ich jetzt?“ komplett entfernt** (Wunsch Niklas, Mi 02.12.2026): Knopf auf Heute, Funktion `whatNow` samt Helfern in `planer.js`, Hilfetext, CSS und README-Einträge. „↻ Neu planen“ bleibt (rechts ausgerichtet).
 *Stand: Mi 18.11.2026, 14:57 Uhr. Abschluss-Testrunden ohne offene Fehler, Sicherungspunkt `backup-2026-11-18-1457`. Bereit für den Freeze.*
 

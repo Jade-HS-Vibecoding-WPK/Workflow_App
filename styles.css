@@ -75,7 +75,11 @@ body {
   min-height: 100dvh;
   /* Platz für die Leiste unten + iPhone-Home-Balken */
   padding-bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom));
+  /* Spalte: Kopf – Inhalt (wächst) – Fußzeile ganz unten */
+  display: flex;
+  flex-direction: column;
 }
+body > .content { flex: 1 0 auto; }
 
 svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
@@ -1393,3 +1397,23 @@ body.no-scroll { overflow: hidden; }
 .diary li .link-btn { align-self: flex-end; font-size: 0.8rem; }
 .gt-base { position: absolute; top: 33px; height: 3px; border-radius: 2px; background: var(--text-3); }
 .gt-key-base { display: inline-block; width: 18px; height: 3px; margin-right: 4px; vertical-align: middle; background: var(--text-3); border-radius: 2px; }
+
+/* ============================================================
+   Fußzeile und Kontakt-Seite
+   ============================================================ */
+.site-footer {
+  padding: 8px 16px 20px;
+  text-align: center;
+  font-size: 0.85rem;
+}
+.site-footer a { color: var(--text-2); text-decoration: none; }
+.site-footer a:hover, .site-footer a:focus-visible { color: var(--accent); text-decoration: underline; }
+.contact-card {
+  margin-top: 16px;
+  padding: 28px 20px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  text-align: center;
+}
+.contact-card__label { margin: 0 0 6px; color: var(--text-2); font-size: 0.9rem; }
+.contact-card__name { margin: 0; font-size: 1.4rem; font-weight: 700; }
